@@ -1,0 +1,906 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: MEG Careers – Job Listings & Applications 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meg-careers\n"
+"POT-Creation-Date: 2026-12-27T05:34:38+03:00\n"
+"PO-Revision-Date: 2026-12-27 12:00+0300\n"
+"Last-Translator: MEG Venture\n"
+"Language-Team: pt_PT\n"
+"Language: pt_PT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: meg-careers\n"
+"X-Generator: polib\n"
+
+#. Plugin Name of the plugin
+#: meg-careers.php
+msgid "MEG Careers – Job Listings & Applications"
+msgstr ""
+
+#. Description of the plugin
+#: meg-careers.php
+msgid ""
+"Publish job openings, take applications with a CV upload and handle them in "
+"the dashboard. Works with or without WooCommerce."
+msgstr ""
+"Publique vagas de emprego, receba candidaturas com envio de CV e faça a "
+"gestão no painel. Funciona com ou sem WooCommerce."
+
+#. Author of the plugin
+#: meg-careers.php
+msgid "MEG Venture"
+msgstr ""
+
+#. Author URI of the plugin
+#: meg-careers.php
+msgid "https://megventure.com"
+msgstr ""
+
+#: includes/class-admin.php:37 includes/class-settings.php:79
+msgid "Settings"
+msgstr "Opções"
+
+#: includes/class-admin.php:62 includes/class-jobs.php:237
+msgid "Applications"
+msgstr "Candidaturas"
+
+#: includes/class-admin.php:66 includes/class-admin.php:315
+#: includes/class-applications.php:65 includes/class-privacy.php:37
+#: includes/class-privacy.php:51 includes/class-privacy.php:125
+msgid "Job applications"
+msgstr "Candidaturas a vagas"
+
+#: includes/class-admin.php:74
+msgid "You are not allowed to see job applications."
+msgstr "Não tem permissão para ver candidaturas a vagas."
+
+#: includes/class-admin.php:116
+msgid "The CV file is missing or cannot be read."
+msgstr "O ficheiro do CV não existe ou não pode ser lido."
+
+#: includes/class-admin.php:203
+msgid "Saved."
+msgstr "Guardado."
+
+#: includes/class-admin.php:203
+msgid "Deleted."
+msgstr "Eliminado."
+
+#: includes/class-admin.php:220
+msgid "Job application"
+msgstr "Candidatura a vaga"
+
+#: includes/class-admin.php:220
+msgid "← All applications"
+msgstr "← Todas as candidaturas"
+
+#: includes/class-admin.php:222
+msgid "This application no longer exists."
+msgstr "Esta candidatura já não existe."
+
+#: includes/class-admin.php:226 includes/class-admin.php:381
+#: includes/class-admin.php:400 includes/class-privacy.php:95
+msgid "Position"
+msgstr "Cargo"
+
+#: includes/class-admin.php:226 includes/class-admin.php:400
+#: includes/class-mailer.php:68
+msgid "Open application"
+msgstr "Candidatura espontânea"
+
+#: includes/class-admin.php:227 includes/class-admin.php:383
+#: includes/class-admin.php:402 includes/class-privacy.php:111
+msgid "Received"
+msgstr "Recebida"
+
+#: includes/class-admin.php:228 includes/class-privacy.php:97
+msgid "Name"
+msgstr "Nome"
+
+#: includes/class-admin.php:229 includes/class-privacy.php:98
+msgid "E-mail"
+msgstr "Correio eletrónico"
+
+#: includes/class-admin.php:230 includes/class-privacy.php:99
+msgid "Phone"
+msgstr "Telefone"
+
+#: includes/class-admin.php:231 includes/class-privacy.php:100
+msgid "Cover letter"
+msgstr "Carta de apresentação"
+
+#: includes/class-admin.php:232
+msgid "Consent"
+msgstr "Consentimento"
+
+#: includes/class-admin.php:238 includes/class-admin.php:384
+#: includes/class-admin.php:403 includes/class-form.php:501
+#: includes/class-settings.php:175
+msgid "CV"
+msgstr "CV"
+
+#. translators: 1: file name, 2: file size.
+#: includes/class-admin.php:240
+#, php-format
+msgid "Download %1$s (%2$s)"
+msgstr "Transferir %1$s (%2$s)"
+
+#: includes/class-admin.php:249 includes/class-admin.php:336
+#: includes/class-admin.php:382 includes/class-admin.php:401
+#: includes/class-privacy.php:96
+msgid "Status"
+msgstr "Estado"
+
+#: includes/class-admin.php:257 includes/class-privacy.php:104
+msgid "Internal notes"
+msgstr "Notas internas"
+
+#: includes/class-admin.php:260
+msgid ""
+"The applicant receives these notes if they ask for a copy of their data."
+msgstr ""
+"A pessoa candidata recebe estas notas se pedir uma cópia dos seus dados."
+
+#: includes/class-admin.php:265
+msgid "Save"
+msgstr "Guardar"
+
+#: includes/class-admin.php:266
+msgid "Delete application and CV"
+msgstr "Eliminar candidatura e CV"
+
+#: includes/class-admin.php:266 includes/class-admin.php:360
+msgid "Delete permanently? This cannot be undone."
+msgstr "Eliminar permanentemente? Esta ação não pode ser anulada."
+
+#. translators: %s: date and time.
+#: includes/class-admin.php:320
+#, php-format
+msgid ""
+"The site-wide limit on applications was reached on %s, and further ones were "
+"refused for a while. This can be spam."
+msgstr ""
+"O limite de candidaturas do site foi atingido em %s e as seguintes foram "
+"recusadas durante algum tempo. Pode tratar-se de spam."
+
+#. translators: %d: days.
+#: includes/class-admin.php:327
+#, php-format
+msgid "Applications are deleted %d day after they arrive."
+msgid_plural "Applications are deleted %d days after they arrive."
+msgstr[0] "As candidaturas são eliminadas %d dia após a receção."
+msgstr[1] "As candidaturas são eliminadas %d dias após a receção."
+
+#: includes/class-admin.php:334 includes/class-admin.php:343
+msgid "Search applications"
+msgstr "Pesquisar candidaturas"
+
+#: includes/class-admin.php:338
+msgid "All statuses"
+msgstr "Todos os estados"
+
+#: includes/class-admin.php:351
+msgid "Bulk action"
+msgstr "Ação em massa"
+
+#: includes/class-admin.php:353
+msgid "Bulk actions"
+msgstr "Ações em massa"
+
+#. translators: %s: status.
+#: includes/class-admin.php:356
+#, php-format
+msgid "Set status: %s"
+msgstr "Definir estado: %s"
+
+#: includes/class-admin.php:358
+msgid "Delete permanently"
+msgstr "Eliminar permanentemente"
+
+#: includes/class-admin.php:360
+msgid "Apply"
+msgstr "Aplicar"
+
+#: includes/class-admin.php:379
+msgid "Select all"
+msgstr "Selecionar tudo"
+
+#: includes/class-admin.php:380
+msgid "Applicant"
+msgstr "Pessoa candidata"
+
+#: includes/class-admin.php:389
+msgid "No applications found."
+msgstr "Não foram encontradas candidaturas."
+
+#: includes/class-admin.php:398
+msgid "Show more details"
+msgstr "Mostrar mais detalhes"
+
+#: includes/class-admin.php:403
+msgid "Download"
+msgstr "Transferir"
+
+#: includes/class-applications.php:37
+msgctxt "application status"
+msgid "New"
+msgstr "Nova"
+
+#: includes/class-applications.php:38
+msgctxt "application status"
+msgid "Reviewing"
+msgstr "Em análise"
+
+#: includes/class-applications.php:39
+msgctxt "application status"
+msgid "Interview"
+msgstr "Entrevista"
+
+#: includes/class-applications.php:40
+msgctxt "application status"
+msgid "Offer"
+msgstr "Proposta"
+
+#: includes/class-applications.php:41
+msgctxt "application status"
+msgid "Hired"
+msgstr "Contratação"
+
+#: includes/class-applications.php:42
+msgctxt "application status"
+msgid "Rejected"
+msgstr "Recusada"
+
+#: includes/class-form.php:44
+msgid "Enter your name."
+msgstr "Introduza o seu nome."
+
+#: includes/class-form.php:45
+msgid "The name is too long."
+msgstr "O nome é demasiado longo."
+
+#: includes/class-form.php:46
+msgid "Enter your name without links or the characters < and >."
+msgstr "Introduza o seu nome sem ligações nem os carateres < e >."
+
+#: includes/class-form.php:47
+msgid "Enter your e-mail address."
+msgstr "Introduza o seu correio eletrónico."
+
+#: includes/class-form.php:48
+msgid "The e-mail address is too long."
+msgstr "O correio eletrónico é demasiado longo."
+
+#: includes/class-form.php:49
+msgid "Enter a valid e-mail address."
+msgstr "Introduza um correio eletrónico válido."
+
+#: includes/class-form.php:50
+msgid "The phone number is too long."
+msgstr "O número de telefone é demasiado longo."
+
+#: includes/class-form.php:51
+msgid "Enter a phone number using digits, spaces and + ( ) - only."
+msgstr ""
+"Introduza um número de telefone usando apenas algarismos, espaços e os sinais"
+" + ( ) -."
+
+#: includes/class-form.php:52
+msgid "The cover letter is too long."
+msgstr "A carta de apresentação é demasiado longa."
+
+#: includes/class-form.php:53
+msgid "Tick the box to agree before sending."
+msgstr "Assinale a caixa para dar o seu consentimento antes de enviar."
+
+#: includes/class-form.php:54
+msgid "Attach your CV."
+msgstr "Anexe o seu CV."
+
+#: includes/class-form.php:55
+msgid "Attach a PDF, DOC or DOCX file."
+msgstr "Anexe um ficheiro PDF, DOC ou DOCX."
+
+#: includes/class-form.php:56
+msgid "The file is empty."
+msgstr "O ficheiro está vazio."
+
+#. translators: %d: megabytes.
+#: includes/class-form.php:58
+#, php-format
+msgid "The file is larger than %d MB."
+msgstr "O ficheiro tem mais de %d MB."
+
+#: includes/class-form.php:59
+msgid "The file content does not match its type."
+msgstr "O conteúdo do ficheiro não corresponde ao seu tipo."
+
+#: includes/class-form.php:60
+msgid ""
+"The file contains macros, scripts or attachments. Save it as a plain PDF and "
+"try again."
+msgstr ""
+"O ficheiro contém macros, scripts ou anexos. Guarde-o como PDF simples e "
+"tente novamente."
+
+#: includes/class-form.php:61
+msgid "The file could not be uploaded. Try again."
+msgstr "Não foi possível carregar o ficheiro. Tente novamente."
+
+#: includes/class-form.php:63
+msgid "Check this field."
+msgstr "Verifique este campo."
+
+#: includes/class-form.php:113
+msgid "The file is too large to upload. Choose a smaller one."
+msgstr ""
+"O ficheiro é demasiado grande para carregar. Escolha um ficheiro mais "
+"pequeno."
+
+#: includes/class-form.php:143 includes/class-form.php:167
+msgid ""
+"The page was open for too long. Choose your file again and send the form once"
+" more."
+msgstr ""
+"A página esteve aberta durante demasiado tempo. Escolha o ficheiro novamente "
+"e envie o formulário mais uma vez."
+
+#: includes/class-form.php:148
+msgid "This position is not accepting applications."
+msgstr "Este cargo já não aceita candidaturas."
+
+#: includes/class-form.php:163
+msgid ""
+"The form was sent too quickly. Wait a few seconds, choose your file again and"
+" send it once more."
+msgstr ""
+"O formulário foi enviado demasiado depressa. Aguarde alguns segundos, escolha"
+" novamente o ficheiro e envie-o mais uma vez."
+
+#: includes/class-form.php:183
+msgid "Your application was not sent. Check the marked fields."
+msgstr "A sua candidatura não foi enviada. Verifique os campos assinalados."
+
+#: includes/class-form.php:191 includes/class-form.php:214
+#: includes/class-form.php:238
+msgid "Your application could not be saved. Try again later."
+msgstr "Não foi possível guardar a sua candidatura. Tente mais tarde."
+
+#: includes/class-form.php:205
+msgid "We cannot take more applications at the moment. Please try again later."
+msgstr "Neste momento não podemos aceitar mais candidaturas. Tente mais tarde."
+
+#: includes/class-form.php:205
+msgid "Too many applications were sent. Try again tomorrow."
+msgstr "Foram enviadas demasiadas candidaturas. Tente amanhã."
+
+#: includes/class-form.php:418
+msgid "Thank you. Your application has been received."
+msgstr "Obrigado. A sua candidatura foi recebida."
+
+#: includes/class-form.php:420
+msgid "A confirmation is on its way to your e-mail address."
+msgstr "Uma confirmação será enviada para o seu correio eletrónico."
+
+#: includes/class-form.php:440
+msgid "Privacy policy"
+msgstr "Política de privacidade"
+
+#: includes/class-form.php:474
+msgid "Apply for this position"
+msgstr "Candidatar-se a este cargo"
+
+#: includes/class-form.php:474
+msgid "Send an open application"
+msgstr "Enviar candidatura espontânea"
+
+#: includes/class-form.php:482
+msgid "Sending…"
+msgstr "A enviar…"
+
+#: includes/class-form.php:487
+msgid "Leave this field empty"
+msgstr "Deixe este campo vazio"
+
+#: includes/class-form.php:491
+msgid "Full name"
+msgstr "Nome completo"
+
+#: includes/class-form.php:492
+msgid "E-mail address"
+msgstr "Correio eletrónico"
+
+#: includes/class-form.php:493
+msgid "Phone (optional)"
+msgstr "Telefone (opcional)"
+
+#: includes/class-form.php:496
+msgid "Cover letter (optional)"
+msgstr "Carta de apresentação (opcional)"
+
+#: includes/class-form.php:501
+msgid "CV (optional)"
+msgstr "CV (opcional)"
+
+#. translators: %s: size limit.
+#: includes/class-form.php:506
+#, php-format
+msgid ""
+"PDF, DOC or DOCX, up to %s. No photo, date of birth or marital status is "
+"needed."
+msgstr ""
+"PDF, DOC ou DOCX, até %s. Não são necessárias fotografia, data de nascimento "
+"nem estado civil."
+
+#: includes/class-form.php:516
+msgid "Send application"
+msgstr "Enviar candidatura"
+
+#: includes/class-frontend.php:109
+msgid ""
+"Open applications are switched off in Jobs → Settings. Only administrators "
+"see this note."
+msgstr ""
+"As candidaturas espontâneas estão desativadas em Vagas → Opções. Só os "
+"administradores veem este aviso."
+
+#: includes/class-frontend.php:228
+msgid "No open positions match these filters."
+msgstr "Não há cargos abertos que correspondam a estes filtros."
+
+#: includes/class-frontend.php:228
+msgid "There are no open positions at the moment."
+msgstr "Neste momento não há cargos abertos."
+
+#: includes/class-frontend.php:253
+msgid "Previous"
+msgstr "Anterior"
+
+#: includes/class-frontend.php:254
+msgid "Next"
+msgstr "Seguinte"
+
+#: includes/class-frontend.php:257
+msgid "Job pages"
+msgstr "Páginas de vagas"
+
+#: includes/class-frontend.php:273 includes/class-jobs.php:131
+msgid "Department"
+msgstr "Departamento"
+
+#: includes/class-frontend.php:274
+msgid "Location"
+msgstr "Localização"
+
+#: includes/class-frontend.php:284 includes/class-jobs.php:178
+msgid "Employment type"
+msgstr "Tipo de contrato"
+
+#: includes/class-frontend.php:285 includes/class-jobs.php:179
+msgid "Work arrangement"
+msgstr "Modalidade de trabalho"
+
+#: includes/class-frontend.php:302
+msgid "All"
+msgstr "Todos"
+
+#: includes/class-frontend.php:309
+msgid "Show jobs"
+msgstr "Mostrar vagas"
+
+#. translators: %s: date.
+#: includes/class-frontend.php:332
+#, php-format
+msgid "Apply by %s"
+msgstr "Prazo de candidatura: %s"
+
+#: includes/class-frontend.php:358
+msgid "The application form appears when the job is published."
+msgstr "O formulário de candidatura aparece quando a vaga é publicada."
+
+#: includes/class-frontend.php:362
+msgid "This position is no longer accepting applications."
+msgstr "Este cargo já não aceita candidaturas."
+
+#: includes/class-jobs.php:28
+msgid "Full-time"
+msgstr "Tempo inteiro"
+
+#: includes/class-jobs.php:29
+msgid "Part-time"
+msgstr "Tempo parcial"
+
+#: includes/class-jobs.php:30
+msgid "Contract"
+msgstr "Contrato"
+
+#: includes/class-jobs.php:31
+msgid "Temporary"
+msgstr "Temporário"
+
+#: includes/class-jobs.php:32
+msgid "Internship"
+msgstr "Estágio"
+
+#: includes/class-jobs.php:33
+msgid "Other"
+msgstr "Outro"
+
+#: includes/class-jobs.php:44
+msgid "On-site"
+msgstr "Presencial"
+
+#: includes/class-jobs.php:45
+msgid "Hybrid"
+msgstr "Híbrido"
+
+#: includes/class-jobs.php:46
+msgid "Remote"
+msgstr "Remoto"
+
+#: includes/class-jobs.php:104
+msgid "Jobs"
+msgstr "Vagas de emprego"
+
+#: includes/class-jobs.php:105
+msgid "Job"
+msgstr "Vaga de emprego"
+
+#: includes/class-jobs.php:106 includes/class-jobs.php:107
+msgid "Add job"
+msgstr "Adicionar vaga"
+
+#: includes/class-jobs.php:108
+msgid "Edit job"
+msgstr "Editar vaga"
+
+#: includes/class-jobs.php:109
+msgid "New job"
+msgstr "Nova vaga"
+
+#: includes/class-jobs.php:110
+msgid "View job"
+msgstr "Ver vaga"
+
+#: includes/class-jobs.php:111
+msgid "Search jobs"
+msgstr "Pesquisar vagas"
+
+#: includes/class-jobs.php:112
+msgid "No jobs found."
+msgstr "Não foram encontradas vagas."
+
+#: includes/class-jobs.php:113
+msgid "No jobs found in Trash."
+msgstr "Não foram encontradas vagas no lixo."
+
+#: includes/class-jobs.php:114
+msgid "All jobs"
+msgstr "Todas as vagas"
+
+#: includes/class-jobs.php:131
+msgid "Departments"
+msgstr "Departamentos"
+
+#: includes/class-jobs.php:131
+msgid "Add department"
+msgstr "Adicionar departamento"
+
+#: includes/class-jobs.php:132
+msgid "Job locations"
+msgstr "Localizações das vagas"
+
+#: includes/class-jobs.php:132
+msgid "Location (city or area)"
+msgstr "Localização (cidade ou zona)"
+
+#: includes/class-jobs.php:132
+msgid "Add location"
+msgstr "Adicionar localização"
+
+#: includes/class-jobs.php:165
+msgid "Job details"
+msgstr "Detalhes da vaga"
+
+#: includes/class-jobs.php:181
+msgid "Not stated"
+msgstr "Não indicado"
+
+#: includes/class-jobs.php:189
+msgid "Country code"
+msgstr "Código do país"
+
+#: includes/class-jobs.php:191
+msgid "Two letters. Remote jobs need it to appear in job search results."
+msgstr ""
+"Duas letras. As vagas remotas precisam dele para aparecer nos resultados de "
+"pesquisa."
+
+#: includes/class-jobs.php:194
+msgid "Last day to apply"
+msgstr "Último dia para candidatura"
+
+#: includes/class-jobs.php:196
+msgid "The job closes by itself after this day. Empty means no end date."
+msgstr ""
+"A vaga fecha automaticamente após este dia. Vazio significa sem data de fim."
+
+#: includes/class-jobs.php:198
+msgid "Closed: stop taking applications"
+msgstr "Fechada: deixar de aceitar candidaturas"
+
+#: includes/class-jobs.php:255
+msgid "Open"
+msgstr "Aberta"
+
+#: includes/class-jobs.php:255
+msgid "Closed"
+msgstr "Fechada"
+
+#. translators: 1: site title, 2: job title.
+#: includes/class-mailer.php:74
+#, php-format
+msgid "[%1$s] New application for %2$s"
+msgstr "[%1$s] Nova candidatura a %2$s"
+
+#: includes/class-mailer.php:75
+msgid "New job application"
+msgstr "Nova candidatura a vaga"
+
+#. translators: %s: job title.
+#: includes/class-mailer.php:78
+#, php-format
+msgid "Position: %s"
+msgstr "Cargo: %s"
+
+#. translators: %s: applicant name.
+#: includes/class-mailer.php:80
+#, php-format
+msgid "Name: %s"
+msgstr "Nome: %s"
+
+#. translators: %s: e-mail address.
+#: includes/class-mailer.php:82
+#, php-format
+msgid "E-mail: %s"
+msgstr "Correio eletrónico: %s"
+
+#: includes/class-mailer.php:83
+msgid "Open the application in the dashboard to read it and download the CV:"
+msgstr "Abra a candidatura no painel para a ler e transferir o CV:"
+
+#. translators: %s: site title.
+#: includes/class-mailer.php:108
+#, php-format
+msgid "Your application to %s"
+msgstr "A sua candidatura a %s"
+
+#: includes/class-mailer.php:109
+msgid "We have received your application"
+msgstr "Recebemos a sua candidatura"
+
+#. translators: 1: job title, 2: site title.
+#: includes/class-mailer.php:113
+#, php-format
+msgid "Thank you for applying for %1$s at %2$s."
+msgstr "Obrigado por se candidatar ao cargo %1$s na %2$s."
+
+#. translators: %s: site title.
+#: includes/class-mailer.php:115
+#, php-format
+msgid "Thank you for your application to %s."
+msgstr "Obrigado pela sua candidatura a %s."
+
+#. translators: %d: days.
+#: includes/class-mailer.php:117
+#, php-format
+msgid "Your details are deleted after %d day."
+msgid_plural "Your details are deleted after %d days."
+msgstr[0] "Os seus dados são eliminados após %d dia."
+msgstr[1] "Os seus dados são eliminados após %d dias."
+
+#: includes/class-mailer.php:118
+msgid ""
+"To have them deleted sooner, or if you did not send an application, reply to "
+"this e-mail."
+msgstr ""
+"Para que sejam eliminados mais cedo, ou se não enviou uma candidatura, "
+"responda a este correio eletrónico."
+
+#: includes/class-privacy.php:101
+msgid "CV file name"
+msgstr "Nome do ficheiro do CV"
+
+#: includes/class-privacy.php:102
+msgid "Consent given (UTC)"
+msgstr "Consentimento dado (UTC)"
+
+#: includes/class-privacy.php:103 includes/class-settings.php:196
+msgid "Consent text"
+msgstr "Texto do consentimento"
+
+#. translators: %d: number of days applications are kept.
+#: includes/class-settings.php:53
+#, php-format
+msgid ""
+"I agree that my details and CV are stored and used to assess my application. "
+"They are deleted after %d day."
+msgid_plural ""
+"I agree that my details and CV are stored and used to assess my application. "
+"They are deleted after %d days."
+msgstr[0] ""
+"Autorizo que os meus dados e o meu CV sejam guardados e utilizados para "
+"avaliar a minha candidatura. São eliminados após %d dia."
+msgstr[1] ""
+"Autorizo que os meus dados e o meu CV sejam guardados e utilizados para "
+"avaliar a minha candidatura. São eliminados após %d dias."
+
+#: includes/class-settings.php:78 includes/class-settings.php:159
+msgid "Careers settings"
+msgstr "Opções de carreiras"
+
+#: includes/class-settings.php:118
+msgid "A number was not valid. The previous value was kept."
+msgstr "Um número não era válido. Foi mantido o valor anterior."
+
+#: includes/class-settings.php:162
+msgid ""
+"Add the “Job openings” block or the shortcode [megv_careers] to a page to "
+"list your open positions."
+msgstr ""
+"Adicione o bloco «Vagas de emprego» ou o shortcode [megv_careers] a uma "
+"página para listar os seus cargos abertos."
+
+#: includes/class-settings.php:168
+msgid "Hiring organization"
+msgstr "Entidade empregadora"
+
+#: includes/class-settings.php:171
+msgid "Used in search engine data. Empty uses the site title."
+msgstr ""
+"Usado nos dados para motores de pesquisa. Se vazio, usa o título do site."
+
+#: includes/class-settings.php:174
+msgid "Open applications"
+msgstr "Candidaturas espontâneas"
+
+#: includes/class-settings.php:174
+msgid ""
+"Accept applications through the shortcode [megv_careers_apply], without a job"
+msgstr ""
+"Aceitar candidaturas através do shortcode [megv_careers_apply], sem uma vaga"
+
+#: includes/class-settings.php:175
+msgid "Applicants must attach a CV"
+msgstr "As pessoas candidatas têm de anexar um CV"
+
+#: includes/class-settings.php:177
+msgid "Largest CV file (MB)"
+msgstr "Maior ficheiro de CV (MB)"
+
+#. translators: %s: server upload limit.
+#: includes/class-settings.php:183
+#, php-format
+msgid "PDF, DOC and DOCX are accepted. The server upload limit is %s."
+msgstr ""
+"São aceites PDF, DOC e DOCX. O limite de carregamento do servidor é %s."
+
+#: includes/class-settings.php:189
+msgid "Delete applications after (days)"
+msgstr "Eliminar candidaturas após (dias)"
+
+#: includes/class-settings.php:192
+msgid ""
+"Counted from the day the application was received. The application and its CV"
+" file are deleted permanently by a daily task."
+msgstr ""
+"Contado a partir do dia em que a candidatura foi recebida. A candidatura e o "
+"respetivo ficheiro de CV são eliminados definitivamente por uma tarefa "
+"diária."
+
+#: includes/class-settings.php:199
+msgid ""
+"Empty uses the text shown in grey, which follows the retention period. A link"
+" to the privacy policy page is added when one is set."
+msgstr ""
+"Se vazio, usa o texto a cinzento, que segue o prazo de conservação. Quando "
+"existe uma página de política de privacidade, é adicionada uma ligação."
+
+#: includes/class-settings.php:202
+msgid "Notification"
+msgstr "Notificação"
+
+#: includes/class-settings.php:202
+msgid "Send an e-mail about each new application"
+msgstr "Enviar um correio eletrónico por cada nova candidatura"
+
+#: includes/class-settings.php:204
+msgid "Notify these addresses"
+msgstr "Notificar estes endereços"
+
+#: includes/class-settings.php:207
+msgid ""
+"Up to five, separated by commas. Empty uses the site administration address."
+msgstr ""
+"Até cinco, separados por vírgulas. Se vazio, usa o endereço de administração "
+"do site."
+
+#: includes/class-settings.php:210
+msgid "Confirmation"
+msgstr "Confirmação"
+
+#: includes/class-settings.php:210
+msgid "Send the applicant an e-mail confirming receipt"
+msgstr "Enviar à pessoa candidata um correio eletrónico a confirmar a receção"
+
+#: includes/class-settings.php:211
+msgid "Uninstall"
+msgstr "Desinstalação"
+
+#: includes/class-settings.php:211
+msgid ""
+"Delete jobs, applications, CV files and settings when the plugin is deleted"
+msgstr ""
+"Eliminar vagas, candidaturas, ficheiros de CV e opções quando o plugin for "
+"eliminado"
+
+#: blocks/jobs/editor.js:19
+msgid "Job list"
+msgstr "Lista de vagas"
+
+#: blocks/jobs/editor.js:22
+msgid "Show filters"
+msgstr "Mostrar filtros"
+
+#: blocks/jobs/editor.js:32
+msgid "Jobs per page"
+msgstr "Vagas por página"
+
+#: blocks/jobs/editor.js:39
+msgid "Only this department (slug)"
+msgstr "Apenas este departamento (slug)"
+
+#: blocks/jobs/block.json
+msgctxt "block title"
+msgid "Job openings"
+msgstr "Vagas de emprego"
+
+#: blocks/jobs/block.json
+msgctxt "block description"
+msgid "A list of open positions with filters."
+msgstr "Lista de cargos abertos com filtros."
+
+#. translators: %d: days.
+#: includes/class-privacy.php:201
+#, php-format
+msgid ""
+"When you apply for a job we store your name, e-mail address, phone number, "
+"cover letter and CV, and the time you gave your consent. We use them only to "
+"assess your application and delete them after %d day. A cookie is set when "
+"you send the form, to limit repeated submissions; it lasts one day. For the "
+"same purpose we keep counters and a scrambled fingerprint of what was sent, "
+"for up to one day."
+msgid_plural ""
+"When you apply for a job we store your name, e-mail address, phone number, "
+"cover letter and CV, and the time you gave your consent. We use them only to "
+"assess your application and delete them after %d days. A cookie is set when "
+"you send the form, to limit repeated submissions; it lasts one day. For the "
+"same purpose we keep counters and a scrambled fingerprint of what was sent, "
+"for up to one day."
+msgstr[0] ""
+"Ao candidatar-se a uma vaga, guardamos o seu nome, correio eletrónico, "
+"telefone, carta de apresentação e CV, bem como a hora em que deu o "
+"consentimento. Usamo-los apenas para avaliar a candidatura e eliminamo-los "
+"após %d dia. Ao enviar o formulário é definido um cookie para limitar envios "
+"repetidos; dura um dia. Para a mesma finalidade, guardamos contadores e uma "
+"impressão digital codificada do que foi enviado, durante um dia no máximo."
+msgstr[1] ""
+"Ao candidatar-se a uma vaga, guardamos o seu nome, correio eletrónico, "
+"telefone, carta de apresentação e CV, bem como a hora em que deu o "
+"consentimento. Usamo-los apenas para avaliar a candidatura e eliminamo-los "
+"após %d dias. Ao enviar o formulário é definido um cookie para limitar envios"
+" repetidos; dura um dia. Para a mesma finalidade, guardamos contadores e uma "
+"impressão digital codificada do que foi enviado, durante um dia no máximo."

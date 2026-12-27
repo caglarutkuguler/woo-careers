@@ -1,0 +1,18 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "meg-careers/jobs",
+	"title": "Job openings",
+	"category": "widgets",
+	"icon": "businessperson",
+	"description": "A list of open positions with filters.",
+	"textdomain": "meg-careers",
+	"attributes": {
+		"department": { "type": "string", "default": "" },
+		"perPage": { "type": "integer", "default": 10 },
+		"showFilters": { "type": "boolean", "default": true }
+	},
+	"supports": { "html": false, "align": [ "wide" ] },
+	"editorScript": "megv-jb-block",
+	"style": "megv-jb"
+}
