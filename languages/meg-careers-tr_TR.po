@@ -26,7 +26,7 @@ msgid ""
 "Publish job openings, take applications with a CV upload and handle them in "
 "the dashboard. Works with or without WooCommerce."
 msgstr ""
-"Açık pozisyonları yayımlayın, CV yüklemeli başvuruları alın ve kontrol "
+"Açık pozisyonları yayımlayın, CV yüklemeli başvuruları alın ve yönetim "
 "panelinde yönetin. WooCommerce ile veya onsuz çalışır."
 
 #. Author of the plugin
