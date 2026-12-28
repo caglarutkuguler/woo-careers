@@ -2,6 +2,11 @@
 
 _Only customer-relevant changes are listed. Internal refactoring, tests and housekeeping are omitted._
 
+## 1.0.1 — 2026-12-28
+
+### Fixed
+- Fixed the job editor: the "Employment type" and "Work arrangement" lists, and long labels, no longer stick out of the "Job details" box
+
 ## 1.0.0 — 2026-12-27
 
 ### New

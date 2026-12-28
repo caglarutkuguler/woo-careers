@@ -4,7 +4,7 @@ Tags: jobs, careers, job listing, recruitment, application form
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -102,6 +102,9 @@ The server always checks whether a job is still open. A cached page may show the
 Data is kept unless "Delete jobs, applications, CV files and settings" is ticked. While the plugin is inactive or deleted, **nothing is deleted on schedule**.
 
 == Changelog ==
+
+= 1.0.1 =
+* The drop-down lists and long labels in the "Job details" box of the job editor now stay inside the box.
 
 = 1.0.0 =
 * First release.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 — 2026-12-28
+
+### Fixed
+
+- Fixed the job editor: the "Employment type" and "Work arrangement" lists, and long labels, no longer stick out of the "Job details" box.
+
 ## 1.0.0 — 2026-12-27
 
 ### Added

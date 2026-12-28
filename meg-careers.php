@@ -2,7 +2,7 @@
 /**
  * Plugin Name:          MEG Careers – Job Listings & Applications
  * Description:          Publish job openings, take applications with a CV upload and handle them in the dashboard. Works with or without WooCommerce.
- * Version:              1.0.0
+ * Version:              1.0.1
  * Requires at least:    7.1
  * Requires PHP:         7.4
  * Author:               MEG Venture
@@ -20,7 +20,7 @@ namespace Megventure\Woo\Careers;
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MEGV_JB_VERSION', '1.0.0' );
+define( 'MEGV_JB_VERSION', '1.0.1' );
 define( 'MEGV_JB_FILE', __FILE__ );
 define( 'MEGV_JB_PATH', plugin_dir_path( __FILE__ ) );
 

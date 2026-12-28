@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: MEG Careers – Job Listings & Applications 1.0.0\n"
+"Project-Id-Version: MEG Careers – Job Listings & Applications 1.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meg-careers\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-27T05:34:38+03:00\n"
+"POT-Creation-Date: 2026-12-28T16:00:18+03:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: meg-careers\n"
@@ -40,7 +40,7 @@ msgid "Settings"
 msgstr ""
 
 #: includes/class-admin.php:62
-#: includes/class-jobs.php:237
+#: includes/class-jobs.php:249
 msgid "Applications"
 msgstr ""
 
@@ -456,7 +456,7 @@ msgid "Job pages"
 msgstr ""
 
 #: includes/class-frontend.php:273
-#: includes/class-jobs.php:131
+#: includes/class-jobs.php:132
 msgid "Department"
 msgstr ""
 
@@ -465,12 +465,12 @@ msgid "Location"
 msgstr ""
 
 #: includes/class-frontend.php:284
-#: includes/class-jobs.php:178
+#: includes/class-jobs.php:190
 msgid "Employment type"
 msgstr ""
 
 #: includes/class-frontend.php:285
-#: includes/class-jobs.php:179
+#: includes/class-jobs.php:191
 msgid "Work arrangement"
 msgstr ""
 
@@ -532,100 +532,100 @@ msgstr ""
 msgid "Remote"
 msgstr ""
 
-#: includes/class-jobs.php:104
+#: includes/class-jobs.php:105
 msgid "Jobs"
 msgstr ""
 
-#: includes/class-jobs.php:105
+#: includes/class-jobs.php:106
 msgid "Job"
 msgstr ""
 
-#: includes/class-jobs.php:106
 #: includes/class-jobs.php:107
+#: includes/class-jobs.php:108
 msgid "Add job"
 msgstr ""
 
-#: includes/class-jobs.php:108
+#: includes/class-jobs.php:109
 msgid "Edit job"
 msgstr ""
 
-#: includes/class-jobs.php:109
+#: includes/class-jobs.php:110
 msgid "New job"
 msgstr ""
 
-#: includes/class-jobs.php:110
+#: includes/class-jobs.php:111
 msgid "View job"
 msgstr ""
 
-#: includes/class-jobs.php:111
+#: includes/class-jobs.php:112
 msgid "Search jobs"
 msgstr ""
 
-#: includes/class-jobs.php:112
+#: includes/class-jobs.php:113
 msgid "No jobs found."
 msgstr ""
 
-#: includes/class-jobs.php:113
+#: includes/class-jobs.php:114
 msgid "No jobs found in Trash."
 msgstr ""
 
-#: includes/class-jobs.php:114
+#: includes/class-jobs.php:115
 msgid "All jobs"
 msgstr ""
 
-#: includes/class-jobs.php:131
+#: includes/class-jobs.php:132
 msgid "Departments"
 msgstr ""
 
-#: includes/class-jobs.php:131
+#: includes/class-jobs.php:132
 msgid "Add department"
 msgstr ""
 
-#: includes/class-jobs.php:132
+#: includes/class-jobs.php:133
 msgid "Job locations"
 msgstr ""
 
-#: includes/class-jobs.php:132
+#: includes/class-jobs.php:133
 msgid "Location (city or area)"
 msgstr ""
 
-#: includes/class-jobs.php:132
+#: includes/class-jobs.php:133
 msgid "Add location"
 msgstr ""
 
-#: includes/class-jobs.php:165
+#: includes/class-jobs.php:166
 msgid "Job details"
 msgstr ""
 
-#: includes/class-jobs.php:181
+#: includes/class-jobs.php:193
 msgid "Not stated"
 msgstr ""
 
-#: includes/class-jobs.php:189
+#: includes/class-jobs.php:201
 msgid "Country code"
 msgstr ""
 
-#: includes/class-jobs.php:191
+#: includes/class-jobs.php:203
 msgid "Two letters. Remote jobs need it to appear in job search results."
 msgstr ""
 
-#: includes/class-jobs.php:194
+#: includes/class-jobs.php:206
 msgid "Last day to apply"
 msgstr ""
 
-#: includes/class-jobs.php:196
+#: includes/class-jobs.php:208
 msgid "The job closes by itself after this day. Empty means no end date."
 msgstr ""
 
-#: includes/class-jobs.php:198
+#: includes/class-jobs.php:210
 msgid "Closed: stop taking applications"
 msgstr ""
 
-#: includes/class-jobs.php:255
+#: includes/class-jobs.php:267
 msgid "Open"
 msgstr ""
 
-#: includes/class-jobs.php:255
+#: includes/class-jobs.php:267
 msgid "Closed"
 msgstr ""
 

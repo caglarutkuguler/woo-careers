@@ -88,6 +88,7 @@ class Jobs {
 	public function register() {
 		add_action( 'init', array( $this, 'register_types' ) );
 		add_action( 'add_meta_boxes_' . self::TYPE, array( $this, 'add_box' ) );
+		add_action( 'admin_enqueue_scripts', array( $this, 'box_assets' ) );
 		add_action( 'save_post_' . self::TYPE, array( $this, 'save' ) );
 		add_filter( 'manage_' . self::TYPE . '_posts_columns', array( $this, 'columns' ) );
 		add_action( 'manage_' . self::TYPE . '_posts_custom_column', array( $this, 'column' ), 10, 2 );
@@ -163,6 +164,17 @@ class Jobs {
 	 */
 	public function add_box() {
 		add_meta_box( 'megv_jb_details', __( 'Job details', 'meg-careers' ), array( $this, 'box' ), self::TYPE, 'side', 'high' );
+	}
+
+	/**
+	 * Keeps the fields of the box inside it, on the job edit screen only.
+	 */
+	public function box_assets() {
+		$screen = get_current_screen();
+
+		if ( $screen && 'post' === $screen->base && self::TYPE === $screen->post_type ) {
+			wp_enqueue_style( 'megv-jb-editor', plugins_url( 'assets/job-editor.css', MEGV_JB_FILE ), array(), asset_version( 'assets/job-editor.css' ) );
+		}
 	}
 
 	/**

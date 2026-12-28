@@ -1,0 +1,15 @@
+/*
+ * "Job details" box. The block editor gives select lists content-box sizing,
+ * so "widefat" alone lets the padding push them out of the box.
+ */
+#megv_jb_details select.widefat,
+#megv_jb_details input.widefat {
+	box-sizing: border-box;
+	width: 100%;
+	min-width: 0;
+	max-width: 100%;
+}
+
+#megv_jb_details .inside {
+	overflow-wrap: anywhere;
+}
